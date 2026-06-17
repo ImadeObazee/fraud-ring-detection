@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d0" for="edge" attr.name="weight" attr.type="double"/>
+<graph edgedefault="directed"><node id="2000"/>
+<node id="2001"/>
+<node id="2002"/>
+<node id="2003"/>
+<node id="2004"/>
+<node id="2005"/>
+<node id="2006"/>
+<node id="2007"/>
+<edge source="2000" target="2001">
+  <data key="d0">9040.33</data>
+</edge>
+<edge source="2001" target="2002">
+  <data key="d0">6848.07</data>
+</edge>
+<edge source="2002" target="2003">
+  <data key="d0">6887.09</data>
+</edge>
+<edge source="2003" target="2004">
+  <data key="d0">6818.74</data>
+</edge>
+<edge source="2004" target="2005">
+  <data key="d0">7162.389999999999</data>
+</edge>
+<edge source="2004" target="2001">
+  <data key="d0">1046.6</data>
+</edge>
+<edge source="2004" target="2006">
+  <data key="d0">1054.7</data>
+</edge>
+<edge source="2005" target="2006">
+  <data key="d0">7636.169999999999</data>
+</edge>
+<edge source="2006" target="2007">
+  <data key="d0">8053.73</data>
+</edge>
+<edge source="2006" target="2000">
+  <data key="d0">993.84</data>
+</edge>
+<edge source="2007" target="2000">
+  <data key="d0">6903.2300000000005</data>
+</edge>
+<edge source="2007" target="2002">
+  <data key="d0">1068.24</data>
+</edge>
+</graph></graphml>

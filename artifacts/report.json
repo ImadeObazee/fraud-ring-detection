@@ -1,0 +1,21 @@
+{
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "rings_detected": 8,
+  "accounts_flagged": 52,
+  "true_ring_accounts": 52,
+  "total_accounts": 2038,
+  "total_transactions": 6386,
+  "ring_sizes_detected": [
+    5,
+    5,
+    5,
+    6,
+    7,
+    8,
+    8,
+    8
+  ],
+  "avg_ring_internal_density": 0.323
+}
